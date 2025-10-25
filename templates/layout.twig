@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ticket App</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script defer src="../assets/app.js"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <nav class="bg-white shadow p-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold text-blue-600">TicketApp</h1>
+    <div class="space-x-4">
+      <a href="?page=landing" class="hover:text-blue-500">Home</a>
+      <a href="?page=login" class="hover:text-blue-500">Login</a>
+      <a href="?page=signup" class="hover:text-blue-500">Signup</a>
+      <a href="?page=dashboard" class="hover:text-blue-500">Dashboard</a>
+      <a href="?page=tickets" class="hover:text-blue-500">Tickets</a>
+      <button id="logoutBtn" class="hidden text-red-500">Logout</button>
+    </div>
+  </nav>
+
+  <main class="p-6">
+    <?php include __DIR__ . "/{$page}.twig"; ?>
+  </main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TicketApp (Twig)</title>
+  <link href="/assets/tailwind.css" rel="stylesheet">
+  <style>
+    .container-layout { max-width: 1440px; margin-left:auto; margin-right:auto; }
+    .status-open { color: #16a34a; background:#ecfdf5; padding:4px 8px; border-radius:6px; }
+    .status-in_progress { color: #b45309; background:#fffbeb; padding:4px 8px; border-radius:6px; }
+    .status-closed { color:#6b7280; background:#f3f4f6; padding:4px 8px; border-radius:6px; }
+    .focus-ring:focus { outline: 3px solid rgba(59,130,246,0.3); outline-offset:2px; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="bg-white shadow-sm">
+    <div class="container-layout px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-md bg-gradient-to-br from-indigo-500 to-sky-400 flex items-center justify-center text-white font-bold">TA</div>
+        <div>
+          <h1 class="text-lg font-semibold">TicketApp</h1>
+          <p class="text-xs text-gray-500">Twig implementation • client-side storage</p>
+        </div>
+      </div>
+      <nav>
+        <a href="/?page=landing" class="mr-4 text-sm">Home</a>
+        <a href="/?page=auth" class="mr-4 text-sm">Login / Signup</a>
+        <a href="/?page=dashboard" class="mr-4 text-sm">Dashboard</a>
+        <a href="/?page=tickets" class="text-sm">Tickets</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container-layout px-6 py-8">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="bg-white border-t mt-12">
+    <div class="container-layout px-6 py-6 text-sm text-gray-600 flex justify-between items-center">
+      <div>© {{ "now"|date("Y") }} TicketApp</div>
+      <div class="flex gap-4">
+        <a href="#" class="hover:underline">Privacy</a>
+        <a href="#" class="hover:underline">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" style="position:fixed; right:1rem; top:1rem; z-index:9999;"></div>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>

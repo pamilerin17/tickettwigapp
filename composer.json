@@ -1,0 +1,7 @@
+{
+  "name": "ticketapp/twig",
+  "description": "TicketApp - Twig + Tailwind (client-side storage)",
+  "require": {
+    "twig/twig": "^3.0"
+  }
+}

@@ -1,0 +1,14 @@
+<div class="max-w-2xl mx-auto">
+  <h2 class="text-3xl font-bold mb-4 text-center">Your Tickets</h2>
+  <div class="bg-white shadow rounded p-4 mb-4">
+    <input id="ticketTitle" type="text" placeholder="Ticket Title" class="w-full mb-2 p-2 border rounded" />
+    <textarea id="ticketDesc" placeholder="Description" class="w-full mb-2 p-2 border rounded"></textarea>
+    <select id="ticketStatus" class="w-full mb-3 p-2 border rounded">
+      <option value="open">Open</option>
+      <option value="in_progress">In Progress</option>
+      <option value="closed">Closed</option>
+    </select>
+    <button id="addTicketBtn" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 w-full">Add Ticket</button>
+  </div>
+  <ul id="ticketList" class="space-y-3"></ul>
+</div>

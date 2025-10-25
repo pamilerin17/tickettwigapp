@@ -1,0 +1,37 @@
+{% extends "base.twig" %}
+{% block content %}
+<div class="max-w-md mx-auto bg-white p-6 rounded-lg shadow">
+  <div class="flex justify-between items-center mb-4">
+    <h2 class="text-xl font-semibold">Account</h2>
+    <a href="/?page=landing" class="text-sm text-blue-600 hover:underline">← Back to Home</a>
+  </div>
+
+  <div>
+    <div class="mb-4">
+      <button id="tab-login" class="px-3 py-1 rounded bg-indigo-600 text-white">Login</button>
+      <button id="tab-signup" class="px-3 py-1 rounded border">Sign up</button>
+    </div>
+
+    <form id="auth-form">
+      <div id="signup-fields" style="display:none;">
+        <label class="block mb-2 text-sm">Full name</label>
+        <input id="signup-name" class="w-full border rounded px-3 py-2 mb-3 focus-ring" />
+
+      </div>
+
+      <label class="block mb-2 text-sm">Email</label>
+      <input id="auth-email" type="email" class="w-full border rounded px-3 py-2 mb-3 focus-ring" />
+
+      <label class="block mb-2 text-sm">Password</label>
+      <input id="auth-password" type="password" class="w-full border rounded px-3 py-2 mb-3 focus-ring" />
+
+      <div id="auth-errors" class="text-sm text-red-600 mb-2" aria-live="polite"></div>
+
+      <div class="flex items-center gap-3">
+        <button id="auth-submit" class="px-4 py-2 bg-indigo-600 text-white rounded">Submit</button>
+        <a href="/?page=landing" class="text-sm text-gray-600">Cancel</a>
+      </div>
+    </form>
+  </div>
+</div>
+{% endblock %}
